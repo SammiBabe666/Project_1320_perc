@@ -38,3 +38,7 @@ The code and art are GPL-3.0-or-later with the OP-1 firmware permission (`ep1320
 EP-1320 audio isn't part of this project and isn't covered by that licence: a bank or plugin you build from your
 own exports is for your own use, so don't share it. EP-1320, OP-1 and Teenage Engineering belong to Teenage
 Engineering AB. This is an unofficial fan project, not made or endorsed by Teenage Engineering.
+
+## Compliance
+
+Self-audited for intellectual property, licensing and trademark issues on 14 December 2026: see [COMPLIANCE_AUDIT.md](COMPLIANCE_AUDIT.md).
